@@ -1,8 +1,8 @@
-# 10 — Security Plans & Response (Internal & External)
+# 10: Security Plans & Response (Internal & External)
 
 ## In plain terms
 
-[Section 09](../09-csirt-and-incident-response/README.md) covers what happens *during* an incident — this section covers everything that happens *before* one, to make incidents less likely and less damaging in the first place. Think of it as the difference between a fire department's response plan (Section 09) and a building's fire-prevention program — sprinklers, inspections, fire drills (this section). Both matter; neither replaces the other. As with the incident response plans, VitalCore's proactive security work splits naturally into **internal** (protecting VitalCore's own people and systems) and **external** (protecting and reassuring the 100,000+ portal users, patients, and partners who depend on VitalCore but aren't VitalCore employees).
+[Section 09](../09-csirt-and-incident-response/README.md) covers what happens *during* an incident. This section covers everything that happens *before* one, to make incidents less likely and less damaging in the first place. Think of it as the difference between a fire department's response plan (Section 09) and a building's fire-prevention program: sprinklers, inspections, fire drills (this section). Both matter; neither replaces the other. As with the incident response plans, VitalCore's proactive security work splits naturally into **internal** (protecting VitalCore's own people and systems) and **external** (protecting and reassuring the 100,000+ portal users, patients, and partners who depend on VitalCore but aren't VitalCore employees).
 
 ## Internal Security Plan
 
@@ -32,12 +32,12 @@ Focused on protecting the 100,000+ external portal users, patients, and partner 
 
 ## How the two plans reinforce each other
 
-A weakness in the Internal Security Plan often becomes an External Security Plan problem. For example: the phishing scenario in [Section 06](../06-incident-response-plan/README.md) started as a purely internal risk, but if awareness training (internal) had failed *and* segmentation (internal) had also failed, the next line of defense would have been the External Security Plan's perimeter controls protecting the actual PHI and portal systems. Neither plan is sufficient by itself — this is [defense-in-depth](../03-nist-csf-implementation/protect.md) applied at the organizational-program level, not just the network level.
+A weakness in the Internal Security Plan often becomes an External Security Plan problem. For example: the phishing scenario in [Section 06](../06-incident-response-plan/README.md) started as a purely internal risk, but if awareness training (internal) had failed *and* segmentation (internal) had also failed, the next line of defense would have been the External Security Plan's perimeter controls protecting the actual PHI and portal systems. Neither plan is sufficient by itself. This is [defense-in-depth](../03-nist-csf-implementation/protect.md) applied at the organizational-program level, not just the network level.
 
 ## Ownership
 
 Per the governance model in [govern.md](../03-nist-csf-implementation/govern.md), the Internal Security Plan is owned by the IT Security Lead; the External Security Plan is jointly owned by the IT Security Lead and the Compliance Officer, reflecting that external-facing programs carry regulatory weight (HIPAA, partner BAAs) that purely internal programs don't.
 
 ---
-**Previous:** [← 09 — CSIRT & Incident Response](../09-csirt-and-incident-response/README.md)
-**Next:** [11 — SIEM & SOAR Implementation →](../11-siem-soar-implementation/README.md)
+**Previous:** [← 09: CSIRT & Incident Response](../09-csirt-and-incident-response/README.md)
+**Next:** [11: SIEM & SOAR Implementation →](../11-siem-soar-implementation/README.md)

@@ -1,8 +1,8 @@
-# 03 — NIST Cybersecurity Framework (CSF) 2.0 Implementation
+# 03: NIST Cybersecurity Framework (CSF) 2.0 Implementation
 
 ## In plain terms
 
-The **NIST Cybersecurity Framework** is like a checklist created by the U.S. National Institute of Standards and Technology that helps organizations answer one question: *"Are we covering all the bases when it comes to security?"* Rather than inventing security priorities from scratch, this project organizes every control around NIST CSF's six core functions — a structure that's recognized and trusted across the security industry, so any employer reviewing this project can immediately see how the technical work maps to an established standard.
+The **NIST Cybersecurity Framework** is like a checklist created by the U.S. National Institute of Standards and Technology that helps organizations answer one question: *"Are we covering all the bases when it comes to security?"* Rather than inventing security priorities from scratch, this project organizes every control around NIST CSF's six core functions. A structure that's recognized and trusted across the security industry, so any employer reviewing this project can immediately see how the technical work maps to an established standard.
 
 ## The six functions (CSF 2.0)
 
@@ -33,5 +33,5 @@ Segmentation ([Section 02](../02-network-architecture-and-segmentation/README.md
 | Incomplete asset/data inventory | Identify | Asset & data classification ([identify.md](identify.md)) |
 
 ---
-**Previous:** [← 02 — Network Architecture & Segmentation](../02-network-architecture-and-segmentation/README.md)
-**Next:** [04 — Least Privilege & Access Control →](../04-least-privilege-and-access-control/README.md)
+**Previous:** [← 02: Network Architecture & Segmentation](../02-network-architecture-and-segmentation/README.md)
+**Next:** [04: Least Privilege & Access Control →](../04-least-privilege-and-access-control/README.md)

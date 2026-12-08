@@ -1,13 +1,13 @@
-# 04 — Least Privilege & Access Control
+# 04: Least Privilege & Access Control
 
 ## In plain terms
 
-**The Principle of Least Privilege (PoLP)** means every person and every system account gets *only* the access it needs to do its specific job — nothing more, and only for as long as it's needed. Think of it like hotel key cards: a housekeeper's card opens the rooms on their assigned floor, not every room in the hotel, and not the manager's office. Before this project, VitalCore had the network equivalent of a master key that opened every door being handed out to far more people than needed one — this section fixes that.
+**The Principle of Least Privilege (PoLP)** means every person and every system account gets *only* the access it needs to do its specific job. Nothing more, and only for as long as it's needed. Think of it like hotel key cards: a housekeeper's card opens the rooms on their assigned floor, not every room in the hotel, and not the manager's office. Before this project, VitalCore had the network equivalent of a master key that opened every door being handed out to far more people than needed one. This section fixes that.
 
 ## The problem this fixes
 
 VitalCore's original environment had:
-- IT staff sharing a single local administrator account across all corporate laptops (no individual accountability — if something went wrong, there was no way to tell *which* admin did it).
+- IT staff sharing a single local administrator account across all corporate laptops (no individual accountability, if something went wrong, there was no way to tell *which* admin did it).
 - General staff accounts with standing access to file shares and systems well beyond what their job required, "just in case."
 - No formal process for removing access when someone changed roles or left the company.
 
@@ -21,7 +21,7 @@ VitalCore now uses a **three-tier admin model** (a widely recognized Microsoft/i
 | **Tier 1** | Servers, applications (VLAN 20), Clinical Trials systems (VLAN 40) | Server Admins, Clinical Systems Admins |
 | **Tier 2** | End-user workstations (VLAN 10, 30) | Helpdesk/Desktop Support |
 
-**The core rule:** a Tier 2 (helpdesk) admin account can never be used to log into a Tier 0 or Tier 1 system, and a Tier 0 (Domain Admin) account is never used to log into an everyday workstation — this stops a helpdesk laptop compromise (the most common entry point) from ever escalating into full domain control, which is exactly how many real-world ransomware attacks spread from "one laptop" to "the whole company."
+**The core rule:** a Tier 2 (helpdesk) admin account can never be used to log into a Tier 0 or Tier 1 system, and a Tier 0 (Domain Admin) account is never used to log into an everyday workstation. This stops a helpdesk laptop compromise (the most common entry point) from ever escalating into full domain control, which is exactly how many real-world ransomware attacks spread from "one laptop" to "the whole company."
 
 ## Role-Based Access Control (RBAC)
 
@@ -44,7 +44,7 @@ Organizational Units (OUs) and security groups mirror the VLAN/data-classificati
 
 Full process: [access-review-process.md](access-review-process.md)
 
-Access isn't "set and forget" — every Restricted-classification role (Clinical, Manufacturing, Tier 0/1 admin) is reviewed **quarterly**, and every account is reviewed immediately upon role change or termination.
+Access isn't "set and forget". Every Restricted-classification role (Clinical, Manufacturing, Tier 0/1 admin) is reviewed **quarterly**, and every account is reviewed immediately upon role change or termination.
 
 ## How this connects to the rest of the project
 
@@ -53,5 +53,5 @@ Access isn't "set and forget" — every Restricted-classification role (Clinical
 - The Manufacturing OT Owner and Clinical Data Steward roles referenced in [govern.md](../03-nist-csf-implementation/govern.md) are the people who approve changes to these access roles.
 
 ---
-**Previous:** [← 03 — NIST CSF Implementation](../03-nist-csf-implementation/README.md)
-**Next:** [05 — Risk Assessment →](../05-risk-assessment/risk-register.md)
+**Previous:** [← 03: NIST CSF Implementation](../03-nist-csf-implementation/README.md)
+**Next:** [05: Risk Assessment →](../05-risk-assessment/risk-register.md)

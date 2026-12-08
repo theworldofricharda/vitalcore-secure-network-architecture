@@ -1,4 +1,4 @@
-# VitalCore Pharmaceuticals — Secure Network Architecture Portfolio
+# VitalCore Pharmaceuticals: Secure Network Architecture Portfolio
 
 **A hands-on cybersecurity portfolio project demonstrating network segmentation, NIST Cybersecurity Framework (CSF) implementation, HIPAA compliance mapping, and the Principle of Least Privilege (PoLP) for a fictional pharmaceutical & medical device company.**
 
@@ -8,11 +8,11 @@
 
 ## Why this project exists
 
-I built this project to show — not just tell — how I would design and secure a network for an organization that handles some of the most sensitive data and equipment there is: patient/clinical trial records, proprietary drug research, and physical manufacturing equipment — and that also operates a public-facing portal serving over 100,000 external users, supported by a 50+ person IT/Security organization. Every section below walks through a real-world security problem, explains it in plain English first, and then backs it up with the technical implementation a hiring manager or engineering lead would expect to see.
+I built this project to show, not just tell, how I would design and secure a network for an organization that handles some of the most sensitive data and equipment there is: patient/clinical trial records, proprietary drug research, and physical manufacturing equipment, and that also operates a public-facing portal serving over 100,000 external users, supported by a 50+ person IT/Security organization. Every section below walks through a real-world security problem, explains it in plain English first, and then backs it up with the technical implementation a hiring manager or engineering lead would expect to see.
 
 **Each section is written in two layers:**
-1. **"In plain terms"** — what the problem is and why it matters to the business, written for a non-technical reader (e.g., a hiring manager, recruiter, or executive).
-2. **"How it was implemented"** — the actual technical design, configuration, and reasoning, for a technical reviewer.
+1. **"In plain terms"**, what the problem is and why it matters to the business, written for a non-technical reader (e.g., a hiring manager, recruiter, or executive).
+2. **"How it was implemented"**: the actual technical design, configuration, and reasoning, for a technical reviewer.
 
 ---
 
@@ -44,14 +44,14 @@ I built this project to show — not just tell — how I would design and secure
 
 VitalCore Pharmaceuticals is a mid-sized pharmaceutical and medical device company (~1,200 employees) with four physical sites:
 
-- **Corporate HQ** — finance, HR, legal, sales, general office staff
-- **R&D Laboratory** — drug research, formulation, and lab equipment
-- **Manufacturing Plant** — production lines controlled by industrial equipment (OT/SCADA/PLCs)
-- **Clinical Trials Data Center** — patient health data and trial results (HIPAA-regulated)
+- **Corporate HQ**: finance, HR, legal, sales, general office staff
+- **R&D Laboratory**: drug research, formulation, and lab equipment
+- **Manufacturing Plant**: production lines controlled by industrial equipment (OT/SCADA/PLCs)
+- **Clinical Trials Data Center**: patient health data and trial results (HIPAA-regulated)
 
-It also operates **MyVitalCore Portal**, a public web/mobile platform used by over **100,000** patients, referring physicians, and pharmacy partners — supported by a **50+ person IT & Security organization** including a formally chartered CSIRT and a 24/7 SOC (see [Section 09](09-csirt-and-incident-response/README.md) and [Section 11](11-siem-soar-implementation/README.md)).
+It also operates **MyVitalCore Portal**, a public web/mobile platform used by over **100,000** patients, referring physicians, and pharmacy partners, supported by a **50+ person IT & Security organization** including a formally chartered CSIRT and a 24/7 SOC (see [Section 09](09-csirt-and-incident-response/README.md) and [Section 11](11-siem-soar-implementation/README.md)).
 
-Because VitalCore handles regulated patient data, controls physical manufacturing equipment, and exposes services directly to the public internet, a security failure here isn't just an IT problem — it can mean a HIPAA violation, an FDA audit finding, a halted production line, a breach notification to 100,000+ people, or in the worst case, a patient safety issue. That context is what shapes every design decision in this repo.
+Because VitalCore handles regulated patient data, controls physical manufacturing equipment, and exposes services directly to the public internet, a security failure here isn't just an IT problem. It can mean a HIPAA violation, an FDA audit finding, a halted production line, a breach notification to 100,000+ people, or in the worst case, a patient safety issue. That context is what shapes every design decision in this repo.
 
 Read the full profile: [01-company-profile-and-scope/README.md](01-company-profile-and-scope/README.md)
 
@@ -59,4 +59,4 @@ Read the full profile: [01-company-profile-and-scope/README.md](01-company-profi
 
 ## How to navigate this repo
 
-Start at Section 01 and read in order — each section builds on the last (the segmentation design in Section 02 is what makes the access control and monitoring in Sections 03–04 possible; Section 08 extends that segmentation to the external-facing portal, which Sections 09–11 then monitor and respond to). If you only have five minutes, read the **"In plain terms"** box at the top of each section's README.
+Start at Section 01 and read in order, each section builds on the last (the segmentation design in Section 02 is what makes the access control and monitoring in Sections 03-04 possible; Section 08 extends that segmentation to the external-facing portal, which Sections 09-11 then monitor and respond to). If you only have five minutes, read the **"In plain terms"** box at the top of each section's README.

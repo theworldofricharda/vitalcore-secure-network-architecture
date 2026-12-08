@@ -2,7 +2,7 @@
 
 ## In plain terms
 
-A correlation rule (or "detection use case") is a specific pattern the SIEM watches for — "this exact combination of events probably means something bad is happening." A SOAR playbook is what happens automatically the moment that pattern fires, before a human even looks at it. Automating the *first* response step doesn't replace analyst judgment — it just means the obvious, time-critical action (like disabling a clearly-compromised account) happens in seconds instead of whatever time it takes a human to notice the alert, read it, and act.
+A correlation rule (or "detection use case") is a specific pattern the SIEM watches for. "This exact combination of events probably means something bad is happening." A SOAR playbook is what happens automatically the moment that pattern fires, before a human even looks at it. Automating the *first* response step doesn't replace analyst judgment. It just means the obvious, time-critical action (like disabling a clearly-compromised account) happens in seconds instead of whatever time it takes a human to notice the alert, read it, and act.
 
 ## Detection use cases (correlation rules)
 
@@ -19,7 +19,7 @@ A correlation rule (or "detection use case") is a specific pattern the SIEM watc
 
 ## SOAR playbooks (automated first response)
 
-Each playbook below executes automatically the moment its matching detection use case fires — a case is simultaneously opened in the CSIRT's case system, so no automated action happens silently without a human record of it.
+Each playbook below executes automatically the moment its matching detection use case fires. A case is simultaneously opened in the CSIRT's case system, so no automated action happens silently without a human record of it.
 
 ### Playbook: Phishing Email Triage
 **Triggers on:** user-reported or EDR-flagged phishing email.
@@ -39,11 +39,11 @@ Each playbook below executes automatically the moment its matching detection use
 
 ### Playbook: Mass PHI Access/Export
 **Triggers on:** the mass data export detection use case.
-**Automated steps:** (1) automatically suspend the account's access to the Clinical Trials application (not a network-wide action — precisely scoped, per least privilege), (2) immediately page the Compliance & Legal Liaison in addition to the SOC, since this pattern is the single fastest path to a HIPAA breach determination, (3) preserve the exact query/export logs as evidence.
+**Automated steps:** (1) automatically suspend the account's access to the Clinical Trials application (not a network-wide action, precisely scoped, per least privilege), (2) immediately page the Compliance & Legal Liaison in addition to the SOC, since this pattern is the single fastest path to a HIPAA breach determination, (3) preserve the exact query/export logs as evidence.
 
 ## Why automation is scoped this narrowly
 
-Every playbook above takes the *smallest* action that fully contains the specific risk — disabling one account, one switch port, one partner's credentials — never a broad action like "shut down the VLAN" or "disable all portal logins." This mirrors the least-privilege philosophy from [Section 04](../04-least-privilege-and-access-control/README.md): automation should have exactly enough authority to contain the specific problem it's designed for, and no more, so a false positive doesn't cause a self-inflicted outage at the scale of 100,000+ users.
+Every playbook above takes the *smallest* action that fully contains the specific risk (disabling one account, one switch port, one partner's credentials) never a broad action like "shut down the VLAN" or "disable all portal logins." This mirrors the least-privilege philosophy from [Section 04](../04-least-privilege-and-access-control/README.md): automation should have exactly enough authority to contain the specific problem it's designed for, and no more, so a false positive doesn't cause a self-inflicted outage at the scale of 100,000+ users.
 
 ---
-**Back to:** [11 — SIEM & SOAR Implementation](README.md)
+**Back to:** [11: SIEM & SOAR Implementation](README.md)

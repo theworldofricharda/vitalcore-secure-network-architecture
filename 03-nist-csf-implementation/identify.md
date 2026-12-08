@@ -2,7 +2,7 @@
 
 ## In plain terms
 
-You can't protect what you don't know you have. **Identify** is the "inventory and map" stage — cataloging every system, every category of data, and understanding which ones matter most to the business, so that later protection efforts (segmentation, access control) are pointed at the right targets instead of applied evenly and inefficiently everywhere.
+You can't protect what you don't know you have. **Identify** is the "inventory and map" stage, cataloging every system, every category of data, and understanding which ones matter most to the business, so that later protection efforts (segmentation, access control) are pointed at the right targets instead of applied evenly and inefficiently everywhere.
 
 ## Asset inventory (summary)
 
@@ -16,7 +16,7 @@ You can't protect what you don't know you have. **Identify** is the "inventory a
 | Network infrastructure | Switches, firewalls, wireless controllers | Management (70) | Restricted |
 | Public-facing systems | Corporate website, email gateway | DMZ (80) | Confidential |
 
-This inventory is what directly produced the VLAN design in [Section 02](../02-network-architecture-and-segmentation/README.md) — each row above became its own segmentation zone once we identified it as a distinct category with its own sensitivity level.
+This inventory is what directly produced the VLAN design in [Section 02](../02-network-architecture-and-segmentation/README.md). Each row above became its own segmentation zone once we identified it as a distinct category with its own sensitivity level.
 
 ## Data flow mapping
 
@@ -26,7 +26,7 @@ Understanding *how* data moves matters as much as knowing where it sits. Key dat
 - **Manufacturing production data** flows from PLCs (VLAN 50) → SCADA historian (VLAN 50, same zone) → occasionally summarized and exported to Servers (VLAN 20) via the controlled jump host, never in real time and never bidirectionally.
 - **R&D formulas** never leave VLAN 30 in unencrypted form, and are never accessible from Corporate (VLAN 10) at all.
 
-Mapping these flows revealed the original flat network's biggest weakness: PHI and manufacturing control data had *no enforced path* — they were simply reachable from anywhere, because nothing constrained the flow to only the connections above.
+Mapping these flows revealed the original flat network's biggest weakness: PHI and manufacturing control data had *no enforced path*. They were simply reachable from anywhere, because nothing constrained the flow to only the connections above.
 
 ## Risk identification
 
@@ -34,7 +34,7 @@ The formal output of this function feeds directly into the [Risk Register](../05
 
 ## Why this matters
 
-Skipping straight to "let's add firewalls" without first identifying what you actually have is how organizations end up over-protecting low-value assets and under-protecting critical ones. This step is the reason VitalCore's Manufacturing and Clinical zones get materially stricter controls than Corporate — the identification work justified the difference.
+Skipping straight to "let's add firewalls" without first identifying what you actually have is how organizations end up over-protecting low-value assets and under-protecting critical ones. This step is the reason VitalCore's Manufacturing and Clinical zones get materially stricter controls than Corporate. The identification work justified the difference.
 
 ---
-**Back to:** [03 — NIST CSF Implementation](README.md)
+**Back to:** [03: NIST CSF Implementation](README.md)
